@@ -298,9 +298,9 @@ gantt
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#234](https://github.com/wagtail/awesome-wagtail/pull/234) in [wagtail/awesome-wagtail](https://github.com/wagtail/awesome-wagtail)
-2. 🚀 Published release [v0.1.1](https://github.com/mojnomiya/django-quickbooks-sync/releases/tag/v0.1.1) in [mojnomiya/django-quickbooks-sync](https://github.com/mojnomiya/django-quickbooks-sync)
-3. 🚀 Published release [v0.1.0](https://github.com/mojnomiya/django-quickbooks-sync/releases/tag/v0.1.0) in [mojnomiya/django-quickbooks-sync](https://github.com/mojnomiya/django-quickbooks-sync)
+1. 💪 Opened PR [#170](https://github.com/etewiah/awesome-real-estate/pull/170) in [etewiah/awesome-real-estate](https://github.com/etewiah/awesome-real-estate)
+2. 💪 Opened PR [#44](https://github.com/jzarca01/awesome-food/pull/44) in [jzarca01/awesome-food](https://github.com/jzarca01/awesome-food)
+3. 🎉 Merged PR [#234](https://github.com/wagtail/awesome-wagtail/pull/234) in [wagtail/awesome-wagtail](https://github.com/wagtail/awesome-wagtail)
 <!--END_SECTION:activity-->
 
 ---
